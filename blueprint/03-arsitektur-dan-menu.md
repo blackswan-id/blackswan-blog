@@ -7,9 +7,9 @@ Prinsip navigasi untuk situs analisis: **ramping, jernih, dan langsung mengantar
 | Halaman / Route | Fungsi Utama | Prioritas |
 | :--- | :--- | :--- |
 | `/` (Beranda) | Hero manifesto, 1 artikel unggulan (*featured*), daftar analisis terbaru, ringkasan 5 pilar, kotak misi, & langganan *briefing* | **MVP** |
-| `/analisis/` | Arsip seluruh tulisan dengan filter **Cakupan (`Internasional` / `Nasional`)**, **Pilar**, dan urutan tanggal | **MVP** |
-| `/analisis/[slug]/` | Halaman baca satu artikel lengkap (detail anatomi di `04-anatomi-artikel-dan-template.md`) | **MVP** |
-| `/pilar/[nama]/` | Halaman khusus untuk tiap pilar (`sentinel`, `meridian`, `cipher`, `horizon`, `signal`) | **MVP** |
+| `/analisis/` *(EN: `/en/analysis/`)* | Arsip seluruh tulisan dengan filter **Cakupan (`Internasional` / `Nasional`)**, **Pilar**, dan urutan tanggal | **MVP** |
+| `/analisis/[slug]/` *(EN: `/en/analysis/[slug]/`)* | Halaman baca satu artikel lengkap dengan *trailingSlash: 'always'* (detail anatomi di `04-anatomi-artikel-dan-template.md`) | **MVP** |
+| `/pilar/[nama]/` *(EN: `/en/pillars/[nama]/`)* | Halaman khusus untuk tiap pilar (`sentinel`, `meridian`, `cipher`, `horizon`, `signal`) | **MVP** |
 | `/tentang/` | Filosofi *Black Swan* di balik situs, metodologi kajian, dan penjelasan alasan anonimitas | **MVP** |
 | `/metodologi/` | Penjelasan arti *Assessment / Confidence Level* (1–5 bar), standar verifikasi sumber terbuka, dan kebijakan koreksi | **MVP** |
 | `/disclaimer/` | Batasan hukum: kajian independen pribadi, bukan nasihat investasi/hukum, tidak mewakili institusi mana pun | **MVP** |
@@ -24,7 +24,7 @@ Di `index-2.html`, header berisi logo + 5 tautan pilar + tombol *dark/light mode
 - **Opsi 1 (Minimalis & Umum):** `Beranda` · `Analisis` · `Pilar ▾` · `Tentang` · `Metodologi` + ikon *Search* + *Theme Toggle*.
 - **Opsi 2 (Berbasis Pilar seperti `index-2.html`):** `Sentinel` · `Meridian` · `Cipher` · `Horizon` · `Signal` + `Tentang` + *Theme Toggle*.
 
-- **[REVISI / PUTUSKAN]:** Mana yang lebih kamu suka untuk navigasi desktop? *(Catatan: untuk halaman HP, menu tetap masuk ke laci / `mobile-nav` seperti di `index-2.html`.)*
+- **Keputusan final:** **Opsi 1** — `Beranda` · `Analisis` · `Pilar ▾` · `Tentang` · `Metodologi` + pengalih bahasa **`ID | EN`** + *Theme Toggle* *(ikon Search ditambahkan di Fase 2 saat Pagefind aktif; pada layar HP masuk ke laci / `mobile-nav`).*
 
 ## 3. Struktur Footer (Navigasi Bawah)
 

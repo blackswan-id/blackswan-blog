@@ -4,16 +4,20 @@ Seluruh token visual di bawah ini diekstrak langsung dari `index-2.html` dengan 
 
 ## 1. Logo & Aset Grafis
 
-Saat ini di root repositori terdapat:
-- `blackswan-blog.svg` (~748 KB)
-- `favicon.svg` (~748 KB)
-- Ikon SVG *inline* angsa hitam minimalis di `index.html` dan `index-2.html` (`viewBox="0 0 60 60"`).
+Identitas logo final menggunakan konsep **A2 — *The Threshold* (*Via Negativa*)**: siluet angsa kaligrafi tanpa mata menghadap ke kanan (proyeksi masa depan), disusun dari kontur leher–dasar dan satu sayap pena tajam yang terpisah ruang negatif (*The Unseen Analyst*), berdiri di atas garis cakrawala dengan dua gema garis tipis di bawah permukaan (*"Between the visible and the inevitable"*), menggunakan tinta datar `#c9a84c` tanpa gradien metalik.
 
-**Variasi yang perlu disiapkan:**
-- [ ] **Logomark (simbol angsa saja)** — pakai SVG vektor bersih berukuran **< 5 KB** untuk *header* dan *favicon*.
-- [ ] **Wordmark** — teks `BLACK SWAN` dengan *Cormorant Garamond*, `letter-spacing: 0.18em–0.22em`.
-- [ ] **Favicon PNG/ICO + Apple Touch Icon** — ganti `favicon.svg` 748 KB dengan SVG ringan + `apple-touch-icon.png` (180×180 px).
-- [ ] **Default OG Image (1200×630 px)** — *thumbnail* standar saat tautan website dibagikan ke WhatsApp, X, atau LinkedIn.
+Saat ini di root repositori terdapat:
+- `blackswan-blog.svg` (~1.5 KB — `viewBox="0 0 120 120"`, vektor murni datar `#c9a84c`, transparan, siap dipakai sebagai *logomark* utama).
+- `favicon.svg` (~1.2 KB — `viewBox="0 0 64 64"`, *logomark* `#c9a84c` di atas kotak membulat obsidian `#070707` dengan garis tepi emas tipis).
+- `apple-touch-icon.png` (180×180 px, ~16 KB — latar penuh `#070707` untuk iOS home screen).
+- `og-default.png` (1200×630 px, ~181 KB — *thumbnail* standar Open Graph untuk WhatsApp, X, LinkedIn).
+- *(Versi SVG lama 748 KB tetap tersimpan aman di riwayat Git.)*
+
+**Status variasi aset:**
+- [x] **Logomark (simbol angsa *The Threshold*)** — `blackswan-blog.svg` vektor bersih berukuran **1.5 KB (< 5 KB)**.
+- [ ] **Wordmark** — teks `BLACK SWAN` dengan *Cormorant Garamond*, `letter-spacing: 0.18em–0.22em` (diimplementasikan di komponen *Header* Astro).
+- [x] **Favicon SVG ringan + Apple Touch Icon** — `favicon.svg` (**1.2 KB**) + `apple-touch-icon.png` (180×180 px, **16 KB**).
+- [x] **Default OG Image (1200×630 px)** — `og-default.png` (**181 KB**).
 
 ## 2. Palet Warna (Sudah Terdefinisi di `index-2.html`)
 
@@ -36,13 +40,13 @@ Saat ini di root repositori terdapat:
 ### Warna 5 Pilar Kajian
 | Pilar | Token | Hex | Cakupan Saat Ini |
 | :--- | :--- | :--- | :--- |
-| **Sentinel** | `--sentinel` | `#e05252` | Pertahanan & Militer |
-| **Meridian** | `--meridian` | `#5285e0` | Geopolitik & HI |
-| **Cipher** | `--cipher` | `#9b59b6` | Kebijakan & Regulasi |
-| **Horizon** | `--horizon` | `#c9a84c` | Proyeksi & Skenario (*Black Swan*) |
+| **Sentinel** | `--sentinel` | `#e05252` | Keamanan, Pertahanan & Risiko Strategis *(global & nasional)* |
+| **Meridian** | `--meridian` | `#5285e0` | Geopolitik & Hubungan Internasional |
+| **Cipher** | `--cipher` | `#9b59b6` | Kebijakan, Regulasi & Tata Kelola |
+| **Horizon** | `--horizon` | `#c9a84c` | Proyeksi, Filosofi & Skenario (*Black Swan*) |
 | **Signal** | `--signal` | `#3dbf7a` | Data & Riset Terbuka |
 
-- **[REVISI / PUTUSKAN]:** Di file `index-2.html`, `Sentinel` masih berfokus sangat kuat pada militer/pertahanan. Pastikan apakah kelima pilar ini sudah pas untuk filosofi *Black Swan* internasional & nasional, atau ada pilar yang ingin diganti namanya (misalnya menambah unsur ekonomi/teknologi atau filosofi).
+- **Keputusan final:** Kelima pilar dipertahankan; cakupan **Sentinel** diperluas dari sekadar militer menjadi **Keamanan, Pertahanan & Risiko Strategis** agar selaras dengan dimensi internasional & nasional.
 
 ## 3. Tipografi
 
@@ -54,10 +58,10 @@ Saat ini di root repositori terdapat:
 
 ## 4. Art Direction (Gaya Gambar & Visual Artikel)
 
-Di draf `index-2.html`, gambar masih memakai *placeholder* `picsum.photos`. Sebelum *launch*, putuskan satu standar visual yang seragam:
-- [ ] **Opsi A — Tipografi & Minimalis (tanpa foto):** Kartu artikel fokus pada judul serif, kode pilar, dan ringkasan (paling cepat, paling tahan lama, tanpa isu hak cipta gambar).
-- [ ] **Opsi B — Monokrom / Duotone Editorial:** Semua foto atau ilustrasi diberi filter hitam-putih gelap + *tint* emas tipis agar menyatu dengan tema situs.
-- [ ] **Opsi C — Grafik & Diagram Data Kustom:** Khusus untuk artikel *Signal* dan *Horizon*, tampilkan peta/grafik buatan sendiri (SVG/PNG bersih).
+Di draf `index-2.html`, gambar masih memakai *placeholder* `picsum.photos`. **Keputusan standar visual:** kombinasi **Opsi A + Opsi C** (tanpa foto stok):
+- [x] **Opsi A — Tipografi & Minimalis (default semua artikel):** Kartu artikel fokus pada judul serif, kode pilar, cakupan, dan ringkasan (paling cepat, paling tahan lama, tanpa isu hak cipta gambar).
+- [ ] **Opsi B — Monokrom / Duotone Editorial:** *(Tidak dipilih untuk MVP.)*
+- [x] **Opsi C — Grafik & Diagram Data Kustom (pendukung):** Khusus untuk artikel yang membutuhkan visualisasi (terutama *Signal* dan *Horizon*), tampilkan peta/grafik/diagram buatan sendiri dalam format SVG/PNG bersih.
 
 ## 5. Checklist Aksesibilitas & Kualitas Visual
 

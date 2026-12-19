@@ -57,7 +57,12 @@ readingTime: 10
 Jelaskan fakta dasar dari peristiwa internasional/nasional yang dibahas dan narasi arus utama yang beredar.
 
 ## Lensa Filosofi Black Swan
-Bedah masalahnya menggunakan kerangka teori (misalnya: apakah ini ilusi stabilitas, ketergantungan pada *Gaussian/Mediocristan*, *asymmetric payoff*, atau *narrative fallacy*?).
+Bedah masalahnya menggunakan 1–2 lensa kerangka Taleb yang paling relevan:
+- **Extremistan vs Mediocristan:** apakah risikonya linear/normal atau *fat-tailed*?
+- **Antifragility:** apakah sistem/kebijakan menjadi rapuh, *robust*, atau menguat dari guncangan?
+- **Skin in the Game:** siapa yang mengambil keputusan, dan siapa yang menanggung risikonya?
+- **Via Negativa:** hal apa yang perlu dikurangi/dihilangkan agar kerapuhan menurun?
+- *(Pendukung)* **Narrative Fallacy / Lindy Effect:** bias narasi pasca-kejadian atau uji daya tahan historis.
 
 ## Implikasi Strategis (Orde Pertama & Kedua)
 - **Dampak Langsung:** ...
